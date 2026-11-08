@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "situations": [
   {
    "id": "cafe",
@@ -224,6 +224,18 @@
     {
      "ko": "방을 바꿀 수 있어요?",
      "en": "Can I change rooms?"
+    },
+    {
+     "ko": "체크인하려고 하는데요",
+     "en": "I'd like to check in"
+    },
+    {
+     "ko": "짐 좀 맡겨도 될까요?",
+     "en": "Can I leave my luggage here?"
+    },
+    {
+     "ko": "수건 좀 더 주세요",
+     "en": "More towels, please"
     }
    ]
   },
@@ -404,6 +416,14 @@
     {
      "ko": "사진 찍어도 돼요?",
      "en": "Can I take photos?"
+    },
+    {
+     "ko": "응원봉 어디서 사요?",
+     "en": "Where can I buy a lightstick?"
+    },
+    {
+     "ko": "목 다 나갔어",
+     "en": "I lost my voice"
     }
    ]
   },
@@ -580,6 +600,18 @@
     {
      "ko": "시간 있어요?",
      "en": "Do you have time?"
+    },
+    {
+     "ko": "오늘 진짜 덥다",
+     "en": "It's really hot today"
+    },
+    {
+     "ko": "우산 챙겨",
+     "en": "Bring an umbrella"
+    },
+    {
+     "ko": "눈 온다!",
+     "en": "It's snowing!"
     }
    ]
   },
@@ -648,6 +680,312 @@
     {
      "ko": "영어 할 줄 아는 분 계세요?",
      "en": "Is there anyone who speaks English?"
+    },
+    {
+     "ko": "도와주세요!",
+     "en": "Help!"
+    },
+    {
+     "ko": "경찰 불러 주세요",
+     "en": "Please call the police"
+    },
+    {
+     "ko": "여권을 잃어버렸어요",
+     "en": "I lost my passport"
+    }
+   ]
+  },
+  {
+   "id": "convenience",
+   "title": "At the convenience store",
+   "phrases": [
+    {
+     "ko": "봉투 필요하세요?",
+     "en": "Do you need a bag?"
+    },
+    {
+     "ko": "봉투 하나 주세요",
+     "en": "One bag, please"
+    },
+    {
+     "ko": "이거 데워 주세요",
+     "en": "Please heat this up"
+    },
+    {
+     "ko": "젓가락 주세요",
+     "en": "Chopsticks, please"
+    },
+    {
+     "ko": "1+1이에요",
+     "en": "It's buy one get one free"
+    },
+    {
+     "ko": "카드로 할게요",
+     "en": "I'll pay by card"
+    },
+    {
+     "ko": "현금으로 할게요",
+     "en": "I'll pay in cash"
+    },
+    {
+     "ko": "영수증은 버려 주세요",
+     "en": "You can throw the receipt away"
+    },
+    {
+     "ko": "포인트 적립하시겠어요?",
+     "en": "Would you like to collect points?"
+    }
+   ]
+  },
+  {
+   "id": "airport",
+   "title": "At the airport",
+   "phrases": [
+    {
+     "ko": "인천공항 가 주세요",
+     "en": "To Incheon Airport, please"
+    },
+    {
+     "ko": "창가 자리로 주세요",
+     "en": "A window seat, please"
+    },
+    {
+     "ko": "통로 자리로 주세요",
+     "en": "An aisle seat, please"
+    },
+    {
+     "ko": "짐은 몇 개까지 돼요?",
+     "en": "How many bags can I check?"
+    },
+    {
+     "ko": "탑승구가 어디예요?",
+     "en": "Where is the gate?"
+    },
+    {
+     "ko": "비행기가 지연됐어요",
+     "en": "The flight is delayed"
+    },
+    {
+     "ko": "환전하는 곳이 어디예요?",
+     "en": "Where can I exchange money?"
+    },
+    {
+     "ko": "여행 왔어요",
+     "en": "I'm here for travel"
+    },
+    {
+     "ko": "일주일 있을 거예요",
+     "en": "I'll stay for a week"
+    },
+    {
+     "ko": "신고할 물건 없어요",
+     "en": "Nothing to declare"
+    }
+   ]
+  },
+  {
+   "id": "salon",
+   "title": "At the hair salon",
+   "phrases": [
+    {
+     "ko": "커트하려고요",
+     "en": "I'd like a haircut"
+    },
+    {
+     "ko": "조금만 다듬어 주세요",
+     "en": "Just a trim, please"
+    },
+    {
+     "ko": "앞머리 잘라 주세요",
+     "en": "Please cut my bangs"
+    },
+    {
+     "ko": "짧게 해 주세요",
+     "en": "Short, please"
+    },
+    {
+     "ko": "염색하고 싶어요",
+     "en": "I'd like to dye my hair"
+    },
+    {
+     "ko": "이 사진처럼 해 주세요",
+     "en": "Make it like this photo"
+    },
+    {
+     "ko": "파마하면 얼마예요?",
+     "en": "How much is a perm?"
+    },
+    {
+     "ko": "너무 짧지 않게 해 주세요",
+     "en": "Not too short, please"
+    }
+   ]
+  },
+  {
+   "id": "delivery",
+   "title": "Ordering delivery",
+   "phrases": [
+    {
+     "ko": "배달 시켜 먹을까?",
+     "en": "Shall we order delivery?"
+    },
+    {
+     "ko": "문 앞에 놔 주세요",
+     "en": "Please leave it at the door"
+    },
+    {
+     "ko": "벨 누르지 말아 주세요",
+     "en": "Please don't ring the bell"
+    },
+    {
+     "ko": "맵지 않게 해 주세요",
+     "en": "Not spicy, please"
+    },
+    {
+     "ko": "배달비 얼마예요?",
+     "en": "How much is the delivery fee?"
+    },
+    {
+     "ko": "언제 도착해요?",
+     "en": "When will it arrive?"
+    },
+    {
+     "ko": "주문 취소할 수 있어요?",
+     "en": "Can I cancel the order?"
+    },
+    {
+     "ko": "리뷰 쓸게요",
+     "en": "I'll write a review"
+    }
+   ]
+  },
+  {
+   "id": "dating",
+   "title": "Dating and romance",
+   "phrases": [
+    {
+     "ko": "오늘 시간 있어?",
+     "en": "Are you free today?"
+    },
+    {
+     "ko": "같이 밥 먹을래?",
+     "en": "Want to grab a meal together?"
+    },
+    {
+     "ko": "보고 싶었어",
+     "en": "I missed you"
+    },
+    {
+     "ko": "연락할게",
+     "en": "I'll text you"
+    },
+    {
+     "ko": "잘 들어갔어?",
+     "en": "Did you get home okay?"
+    },
+    {
+     "ko": "너랑 있으면 좋아",
+     "en": "I like being with you"
+    },
+    {
+     "ko": "우리 사귈래?",
+     "en": "Do you want to go out with me?"
+    },
+    {
+     "ko": "기념일 축하해",
+     "en": "Happy anniversary"
+    },
+    {
+     "ko": "꿈 꿔",
+     "en": "Sweet dreams"
+    },
+    {
+     "ko": "벌써 보고 싶다",
+     "en": "I miss you already"
+    }
+   ]
+  },
+  {
+   "id": "celebrate",
+   "title": "Celebrations",
+   "phrases": [
+    {
+     "ko": "생일 축하해!",
+     "en": "Happy birthday!"
+    },
+    {
+     "ko": "새해 복 많이 받으세요",
+     "en": "Happy New Year"
+    },
+    {
+     "ko": "메리 크리스마스",
+     "en": "Merry Christmas"
+    },
+    {
+     "ko": "졸업 축하해요",
+     "en": "Congratulations on graduating"
+    },
+    {
+     "ko": "합격 축하해!",
+     "en": "Congrats on passing!"
+    },
+    {
+     "ko": "결혼 축하드려요",
+     "en": "Congratulations on your wedding"
+    },
+    {
+     "ko": "건배!",
+     "en": "Cheers!"
+    },
+    {
+     "ko": "고생 많았어",
+     "en": "You worked hard"
+    },
+    {
+     "ko": "앞으로도 잘 부탁해",
+     "en": "I'm counting on you from here on"
+    },
+    {
+     "ko": "수고했어",
+     "en": "Good job / thanks for your effort"
+    }
+   ]
+  },
+  {
+   "id": "drama",
+   "title": "K-drama lines",
+   "phrases": [
+    {
+     "ko": "어떻게 이럴 수가",
+     "en": "How could this happen"
+    },
+    {
+     "ko": "가지 마",
+     "en": "Don't go"
+    },
+    {
+     "ko": "나 너 좋아해",
+     "en": "I like you"
+    },
+    {
+     "ko": "밥은 먹고 다녀?",
+     "en": "Are you eating properly?"
+    },
+    {
+     "ko": "미안하다 사랑한다",
+     "en": "I'm sorry, I love you"
+    },
+    {
+     "ko": "내 말 좀 들어 봐",
+     "en": "Just listen to me"
+    },
+    {
+     "ko": "이게 최선입니까?",
+     "en": "Is this your best?"
+    },
+    {
+     "ko": "너 때문이야",
+     "en": "It's because of you"
     }
    ]
   }
